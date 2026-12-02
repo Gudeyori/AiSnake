@@ -6,7 +6,7 @@ A grid-based pathfinding visualizer built using **C++** and the **raylib** graph
 
 A random grid is generated with obstacles, a start node (**S**), and an end node (**E**). Run BFS or DFS to search for a path from start to end and watch the result animate across the grid, one node at a time.
 
-
+<img width="1590" height="785" alt="PathingBoi" src="https://github.com/user-attachments/assets/4b7998a8-4496-4571-adb7-0f236e3d4f3c" />
 
 Each node visited by the search displays its step count, so you can see how each algorithm explores the grid differently.
 
